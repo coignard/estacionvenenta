@@ -11,7 +11,7 @@ endif()
 find_package(OpenMP COMPONENTS C)
 find_library(MATH_LIBRARY m)
 
-foreach(cover california_rocket_fuel destruction_des_informations)
+foreach(cover california_rocket_fuel destruction_des_informations estacion_venenta)
     add_executable(${cover} ${cover}.c)
     target_include_directories(${cover} SYSTEM PRIVATE stb)
     if (NOT MSVC)
